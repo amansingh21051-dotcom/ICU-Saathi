@@ -1,5 +1,3 @@
-# ICU-Saathi
-AI-powered ICU nursing workload balancer and handover briefing copilot for understaffed district hospitals.
 # ICU Saathi 
 
 AI-assisted tool that helps ICU nurses in district hospitals share workload fairly and hand over patients safely.
@@ -24,4 +22,10 @@ React (PWA) · Python (FastAPI) · PostgreSQL/SQLite · LLM for summaries
 Built for TechXpress Hackathon (Problem Statement TX-HSM-02).
 
 ## Team
-[Your Team Name] – [Member names]
+**Team EqualiCare**
+
+- Aman Kumar Singh (Team Leader)
+- Rajdeep Barai
+- Sujay Jagat
+- Anish Kumar Singh
+- Srijita Ghosh
